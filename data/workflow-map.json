@@ -1,0 +1,21 @@
+{
+  "name": "z image turbo v1",
+  "source": "image_z_image_turbo_V1.json",
+  "nodes": {
+    "positive": "57:27",
+    "negative": "57:32",
+    "sampler": "57:3",
+    "latent": "57:13",
+    "unet": "57:28",
+    "save": "9"
+  },
+  "defaults": {
+    "sampler_name": "res_multistep",
+    "scheduler": "simple",
+    "cfg": 1,
+    "steps": 10,
+    "width": 1024,
+    "height": 1536,
+    "model": "z_image_turbo_bf16.safetensors"
+  }
+}

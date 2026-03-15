@@ -1,0 +1,129 @@
+{
+  "project": "ComfyUI Prompt Builder Web",
+  "version": 1,
+  "sections": [
+    {
+      "id": "subject",
+      "label": "主體身份",
+      "target": "positive",
+      "allowCustom": true,
+      "mode": "multi",
+      "options": [
+        { "label": "1girl", "value": "1girl" },
+        { "label": "1boy", "value": "1boy" },
+        { "label": "solo", "value": "solo" },
+        { "label": "成熟女性", "value": "mature woman" },
+        { "label": "女偵探", "value": "female detective" },
+        { "label": "機器人女孩", "value": "robot girl" },
+        { "label": "奇幻法師", "value": "fantasy mage" }
+      ]
+    },
+    {
+      "id": "appearance",
+      "label": "人物外觀與穿搭",
+      "target": "positive",
+      "allowCustom": true,
+      "mode": "multi",
+      "options": [
+        { "label": "白色洋裝", "value": "white dress" },
+        { "label": "黑色風衣", "value": "black trench coat" },
+        { "label": "皮手套", "value": "leather gloves" },
+        { "label": "銀色長髮", "value": "silver long hair" },
+        { "label": "短髮", "value": "short hair" },
+        { "label": "眼鏡", "value": "glasses" },
+        { "label": "科技裝甲", "value": "futuristic armor" }
+      ]
+    },
+    {
+      "id": "pose",
+      "label": "姿勢與構圖",
+      "target": "positive",
+      "allowCustom": true,
+      "mode": "multi",
+      "options": [
+        { "label": "站立", "value": "standing" },
+        { "label": "回頭看鏡頭", "value": "looking back at viewer" },
+        { "label": "奔跑中", "value": "running" },
+        { "label": "上半身", "value": "upper body" },
+        { "label": "全身", "value": "full body" },
+        { "label": "低角度", "value": "low angle" },
+        { "label": "電影感構圖", "value": "cinematic composition" }
+      ]
+    },
+    {
+      "id": "scene",
+      "label": "場景",
+      "target": "positive",
+      "allowCustom": true,
+      "mode": "multi",
+      "options": [
+        { "label": "霓虹街道", "value": "neon street" },
+        { "label": "教室", "value": "classroom" },
+        { "label": "奇幻森林", "value": "fantasy forest" },
+        { "label": "海邊黃昏", "value": "beach at sunset" },
+        { "label": "未來都市", "value": "futuristic city" },
+        { "label": "雨夜街頭", "value": "rainy night street" }
+      ]
+    },
+    {
+      "id": "lighting",
+      "label": "光線與氛圍",
+      "target": "positive",
+      "allowCustom": true,
+      "mode": "multi",
+      "options": [
+        { "label": "柔光", "value": "soft lighting" },
+        { "label": "霓虹燈光", "value": "neon lighting" },
+        { "label": "金色時刻", "value": "golden hour" },
+        { "label": "體積光", "value": "volumetric lighting" },
+        { "label": "潮濕地面反光", "value": "wet pavement reflections" },
+        { "label": "氛圍感", "value": "atmospheric mood" }
+      ]
+    },
+    {
+      "id": "style",
+      "label": "攝影 / 繪圖風格",
+      "target": "positive",
+      "allowCustom": true,
+      "mode": "multi",
+      "options": [
+        { "label": "anime style", "value": "anime style" },
+        { "label": "realistic", "value": "realistic" },
+        { "label": "cinematic", "value": "cinematic" },
+        { "label": "cyberpunk aesthetic", "value": "cyberpunk aesthetic" },
+        { "label": "watercolor", "value": "watercolor" },
+        { "label": "illustration", "value": "illustration" }
+      ]
+    },
+    {
+      "id": "quality",
+      "label": "品質細節",
+      "target": "positive",
+      "allowCustom": true,
+      "mode": "multi",
+      "options": [
+        { "label": "best quality", "value": "best quality" },
+        { "label": "masterpiece", "value": "masterpiece" },
+        { "label": "ultra detailed", "value": "ultra detailed" },
+        { "label": "sharp focus", "value": "sharp focus" },
+        { "label": "highly detailed", "value": "highly detailed" }
+      ]
+    },
+    {
+      "id": "negative",
+      "label": "負向 Prompt",
+      "target": "negative",
+      "allowCustom": true,
+      "mode": "multi",
+      "options": [
+        { "label": "lowres", "value": "lowres" },
+        { "label": "blurry", "value": "blurry" },
+        { "label": "bad hands", "value": "bad hands" },
+        { "label": "extra fingers", "value": "extra fingers" },
+        { "label": "deformed anatomy", "value": "deformed anatomy" },
+        { "label": "watermark", "value": "watermark" },
+        { "label": "text", "value": "text" }
+      ]
+    }
+  ]
+}

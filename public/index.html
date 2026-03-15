@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ComfyUI Prompt Builder Web</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>ComfyUI Prompt Builder Web</h1>
+        <p>快速拼裝 prompt，直接送進 ComfyUI API 出圖。</p>
+      </div>
+      <div class="status-box">
+        <div>ComfyUI 狀態：<span id="healthStatus">檢查中...</span></div>
+        <div>API：<span id="apiTarget">-</span></div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <section class="panel">
+          <h2>參考站拆解摘要</h2>
+          <ul id="referenceSummary"></ul>
+        </section>
+        <section class="panel">
+          <h2>生成參數</h2>
+          <div class="grid two">
+            <label>Width <input id="width" type="number" value="768" step="64" /></label>
+            <label>Height <input id="height" type="number" value="1024" step="64" /></label>
+            <label>Steps <input id="steps" type="number" value="20" /></label>
+            <label>CFG <input id="cfg" type="number" value="7" step="0.5" /></label>
+            <label>Seed <input id="seed" type="number" placeholder="留空隨機" /></label>
+            <label>Sampler <input id="sampler" type="text" value="euler" /></label>
+            <label class="span-2">Model <input id="model" type="text" placeholder="model.safetensors" /></label>
+          </div>
+          <button id="generateBtn" class="primary">生成圖片</button>
+        </section>
+      </aside>
+
+      <section class="content">
+        <section class="panel">
+          <h2>Prompt Builder</h2>
+          <div id="sectionsContainer" class="sections"></div>
+        </section>
+
+        <section class="panel">
+          <div class="result-head">
+            <h2>即時輸出</h2>
+            <div class="actions">
+              <button id="copyPositiveBtn">複製正向</button>
+              <button id="copyNegativeBtn">複製負向</button>
+              <button id="clearSelectionsBtn">清空勾選</button>
+            </div>
+          </div>
+          <label>Positive Prompt<textarea id="positivePrompt"></textarea></label>
+          <label>Negative Prompt<textarea id="negativePrompt"></textarea></label>
+        </section>
+
+        <section class="panel">
+          <div class="result-head">
+            <h2>生成結果</h2>
+            <div id="jobStatus" class="job-status idle">尚未送出</div>
+          </div>
+          <div id="jobMeta" class="job-meta"></div>
+          <div id="gallery" class="gallery"></div>
+        </section>
+
+        <section class="panel">
+          <div class="result-head">
+            <h2>最近結果</h2>
+            <button id="clearHistoryBtn">清空最近結果</button>
+          </div>
+          <div id="historyGallery" class="gallery"></div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
